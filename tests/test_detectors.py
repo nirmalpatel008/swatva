@@ -6,6 +6,7 @@ from swatva.detectors import (
     is_aadhaar,
     is_ifsc,
     is_pan,
+    is_passport,
     is_phone,
     mask_email,
     mask_keep_last4,
@@ -100,3 +101,23 @@ def test_identifiers_hidden_in_free_text():
     assert embedded_matches("call father on 98250 12345 if late") == {"phone"}
     assert "email" in embedded_matches("guardian email x.y@gmail.com")
     assert embedded_matches("Room changed on request") == set()
+
+
+def test_passport_format():
+    assert is_passport("K1234567")
+    assert is_passport(" k1234567 ")
+    assert not is_passport("K123456")  # too short
+    assert not is_passport("K12345678")  # too long
+    assert not is_passport("KA123456")  # two letters
+    assert not is_passport("12345678")  # no letter
+
+
+def test_passport_needs_column_hint():
+    vals = ["K1234567", "M7654321", "Z0000001"] * 5
+    for column in ["passport_no", "પાસપોર્ટ નંબર", "पासपोर्ट संख्या"]:
+        f = classify_column(column, vals)
+        assert f and f.detector.id == "passport"
+    assert f.example == "XXXX4567"
+    assert classify_column("ref_code", vals) is None
+    f = classify_column("roll_no", vals)
+    assert f and f.detector.id == "student_id"  # flagged as an ID, not as a passport

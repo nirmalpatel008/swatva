@@ -114,6 +114,7 @@ Everything is made up: no real person's data is in this repo.
 |---|---|---|
 | Aadhaar number | `2345 6789 0124` | 12 digits, valid Verhoeff checksum, works even without a helpful column name |
 | APAAR / ABC ID | 12-digit academic ID | 12 digits in a column named like `apaar` or `abc_id` |
+| Passport number | `K1234567` | One letter and 7 digits in a column named like `passport` |
 | PAN | `ABCPE1234F` | Format plus a valid holder-type letter |
 | Mobile number | `98765 43210`, `+91...` | Indian mobile format |
 | Email | | Address format |

@@ -69,6 +69,7 @@ _SEP = re.compile(r"[\s\-]")
 AADHAAR_RE = re.compile(r"^[2-9]\d{11}$")
 TWELVE_DIGITS_RE = re.compile(r"^\d{12}$")
 PAN_RE = re.compile(r"^[A-Z]{3}[PCHFATBLJG][A-Z]\d{4}[A-Z]$")
+PASSPORT_RE = re.compile(r"^[A-Z]\d{7}$")
 IFSC_RE = re.compile(r"^[A-Z]{4}0[A-Z0-9]{6}$")
 EMAIL_RE = re.compile(r"^[\w.+\-]+@[\w\-]+(\.[\w\-]+)+$")
 PHONE_RE = re.compile(r"^(?:\+?91|0)?[6-9]\d{9}$")
@@ -99,6 +100,10 @@ def is_twelve_digits(v: str) -> bool:
 
 def is_pan(v: str) -> bool:
     return bool(PAN_RE.match(v.strip().upper()))
+
+
+def is_passport(v: str) -> bool:
+    return bool(PASSPORT_RE.match(v.strip().upper()))
 
 
 def is_ifsc(v: str) -> bool:
@@ -240,6 +245,12 @@ DETECTORS: list[Detector] = [
         _h(r"\bpan\b|pan\s?(no|number|card)|permanent\s?account"), needs_hint=False, hint_only_ok=False,
         mask=mask_keep_last4,
         note="Usually needed only for salary and TDS. Restrict to accounts staff.",
+    ),
+    Detector(
+        "passport", "Passport number", "identity", is_passport,
+        _h(r"passport|પાસપોર્ટ|पासपोर्ट"), needs_hint=True, hint_only_ok=False,
+        mask=mask_keep_last4,
+        note="Government ID used for travel. Keep it only where it is needed, and limit who can see it.",
     ),
     Detector(
         "phone", "Mobile number", "contact", is_phone,

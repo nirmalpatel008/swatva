@@ -1,9 +1,8 @@
 # Changelog
 
-## 0.1.3 (December 2026)
+## Unreleased
 
-- **On PyPI.** Install with `pip install "swatva[excel]"`. No git needed.
-- New releases are published to PyPI automatically from GitHub, with no passwords or tokens stored anywhere.
+- Detects Indian passport numbers when the column name says passport (English, Gujarati or Hindi).
 - Five starter issues for new contributors: voter ID, ABHA health ID and passport detectors, Marathi column names, and a Gujarati quick start. See the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue).
 - A one-click GitHub Action that sets up the project's labels and starter issues.
 
