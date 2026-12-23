@@ -46,7 +46,7 @@ See a full example in [`docs/sample-report.md`](https://github.com/nirmalpatel00
 - **Nothing leaves your machine.** No cloud, no upload, no telemetry. The installed tool makes no network calls at all. The [browser version](https://swatva.org/try.html) downloads Swatva's code once, then scans your file inside the page without sending it anywhere.
 - **Files are opened read-only.** Swatva never changes your data.
 - **Reports never show full values.** Every example is masked (`XXXXXXXX3898`, `r***@gmail.com`, `R. P.`), so a report is safe to share with your principal or your auditor.
-- **No dependencies** beyond Python itself (Excel support needs `openpyxl`).
+- **One small dependency:** `openpyxl`, a widely used open-source library for reading Excel files. It installs automatically.
 
 ## Quick start
 
@@ -57,10 +57,8 @@ To run it on your own computer, you need Python 3.10 or newer.
 **Install from PyPI:**
 
 ```bash
-pip install "swatva[excel]"
+pip install swatva
 ```
-
-The `[excel]` part adds Excel support. Leave it out if you only scan CSV files and databases.
 
 Download the [sample files](https://swatva.org/swatva-sample-data.zip) (all fake), unzip them, and run:
 
@@ -73,7 +71,7 @@ python -m swatva scan swatva-sample-data
 ```bash
 git clone https://github.com/nirmalpatel008/swatva.git
 cd swatva
-pip install -e ".[excel]"
+pip install -e .
 
 # Try it on a fake college, no real data needed
 swatva scan sample_data

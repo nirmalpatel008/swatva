@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (December 2026)
+
+- Excel support is now included by default. `pip install swatva` reads Excel, CSV and SQLite files, with nothing extra to add. The older `pip install "swatva[excel]"` still works.
+
 ## 0.1.3 (December 2026)
 
 - **On PyPI.** Install with `pip install "swatva[excel]"`. No git needed.
