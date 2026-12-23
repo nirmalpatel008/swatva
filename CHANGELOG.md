@@ -1,13 +1,14 @@
 # Changelog
 
-## 0.1.4 (December 2026)
+## 0.1.4 (released 23 December 2026)
 
 - Excel support is now included by default. `pip install swatva` reads Excel, CSV and SQLite files, with nothing extra to add. The older `pip install "swatva[excel]"` still works.
 
-## 0.1.3 (December 2026)
+## 0.1.3 (released 23 December 2026)
 
 - **On PyPI.** Install with `pip install "swatva[excel]"`. No git needed.
 - New releases are published to PyPI automatically from GitHub, with no passwords or tokens stored anywhere.
+- Tests now run on every Python version from 3.10 to 3.14.
 - Five starter issues for new contributors: voter ID, ABHA health ID and passport detectors, Marathi column names, and a Gujarati quick start. See the [good first issues](https://github.com/nirmalpatel008/swatva/labels/good%20first%20issue).
 - A one-click GitHub Action that sets up the project's labels and starter issues.
 

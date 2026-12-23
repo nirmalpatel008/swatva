@@ -12,7 +12,7 @@ From **13 May 2027**, every organization in India that holds personal data has t
 
 That's what this first version does.
 
-> **Status:** early prototype (v0.1). The scanner works today. Tracking changes, handling data requests and generating notices are on the roadmap below.
+> **Status:** working prototype, [v0.1.4 on PyPI](https://pypi.org/project/swatva/). The scanner works today. Tracking changes, handling data requests and generating notices are on the roadmap below.
 
 ## What it does
 
@@ -39,6 +39,8 @@ Personal data found in 6 table(s).
   82 record(s) in the sample belong to people under 18.
 ```
 
+The under-18 count depends on today's date, so yours may differ.
+
 See a full example in [`docs/sample-report.md`](https://github.com/nirmalpatel008/swatva/blob/main/docs/sample-report.md).
 
 ## The privacy promise
@@ -60,11 +62,15 @@ To run it on your own computer, you need Python 3.10 or newer.
 pip install swatva
 ```
 
+Already have it? Update with `pip install -U swatva`.
+
 Download the [sample files](https://swatva.org/swatva-sample-data.zip) (all fake), unzip them, and run:
 
 ```bash
-python -m swatva scan swatva-sample-data
+swatva scan swatva-sample-data
 ```
+
+The report is saved in a new `swatva-report` folder. Open `swatva-report/swatva-report.html` in a browser.
 
 **Or from a clone, for development:**
 
@@ -81,7 +87,7 @@ swatva scan examples/student_list_sem3.xlsx
 swatva scan path/to/erp.db path/to/admissions.xlsx path/to/folder -o my-report
 ```
 
-Open `my-report/swatva-report.html` in a browser.
+With `-o my-report`, the report goes to `my-report/swatva-report.html` instead.
 
 **On Windows:** if `swatva` is not recognised after installing, use `python -m swatva` instead. It does exactly the same thing:
 
