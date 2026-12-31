@@ -23,8 +23,19 @@
       "repositoryUrl": {
         "url": "https://github.com/nirmalpatel008/swatva"
       },
-      "licenses": ["spdx:MIT"],
-      "tags": ["privacy", "data-protection", "compliance", "education", "india", "python", "security", "open-data"]
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "privacy",
+        "data-protection",
+        "compliance",
+        "education",
+        "india",
+        "python",
+        "security",
+        "open-data"
+      ]
     }
   ],
   "funding": {
@@ -45,12 +56,14 @@
       {
         "guid": "college-pilots-2027",
         "status": "active",
-        "name": "First college pilots and v0.2 (3 months)",
-        "description": "A milestone grant for January to April 2027, paid in three parts. Month 1: run Swatva with the IT department of a Gujarat college on its real records, and publish an anonymised case study (counts only, no personal data). Month 2: add MySQL and PostgreSQL connectors, and an optional scan of a college's own public website for documents that expose personal data. Month 3: release v0.2, publish setup guides in English and Gujarati, and run pilots at two more colleges before the May 2027 deadline.",
-        "amount": 150000,
+        "name": "First college pilots and v0.2 (6 months)",
+        "description": "A milestone grant for January to June 2027, about half my working time for six months, paid in three parts. Months 1 and 2: run Swatva with the IT department of a Gujarat college on its real records, and publish an anonymised case study (counts only, no personal data). Months 3 and 4: add MySQL and PostgreSQL connectors and an optional scan of a college's own public website for documents that expose personal data, and release v0.2. Months 5 and 6: run pilots at two more colleges around the 13 May 2027 deadline, and publish setup guides in English and Gujarati.",
+        "amount": 300000,
         "currency": "INR",
         "frequency": "one-time",
-        "channels": ["bank"]
+        "channels": [
+          "bank"
+        ]
       },
       {
         "guid": "maintainer",
@@ -60,7 +73,10 @@
         "amount": 1000,
         "currency": "USD",
         "frequency": "monthly",
-        "channels": ["bank", "github-sponsors"]
+        "channels": [
+          "bank",
+          "github-sponsors"
+        ]
       },
       {
         "guid": "any-amount",
@@ -70,7 +86,10 @@
         "amount": 0,
         "currency": "INR",
         "frequency": "other",
-        "channels": ["github-sponsors", "bank"]
+        "channels": [
+          "github-sponsors",
+          "bank"
+        ]
       }
     ]
   }
