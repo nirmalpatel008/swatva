@@ -57,7 +57,7 @@
         "guid": "college-pilots-2027",
         "status": "active",
         "name": "First college pilots and v0.2 (6 months)",
-        "description": "A milestone grant for January to June 2027, about half my working time for six months, paid in three parts. Months 1 and 2: run Swatva with the IT department of a Gujarat college on its real records, and publish an anonymised case study (counts only, no personal data). Months 3 and 4: add MySQL and PostgreSQL connectors and an optional scan of a college's own public website for documents that expose personal data, and release v0.2. Months 5 and 6: run pilots at two more colleges around the 13 May 2027 deadline, and publish setup guides in English and Gujarati.",
+        "description": "Six months, January to June 2027, at about half my working time, paid in three parts. Months 1-2: pilot with a Gujarat college IT department on its real records, plus an anonymised case study (counts only). Months 3-4: MySQL and PostgreSQL connectors, an optional scan of the college's own website, and the v0.2 release. Months 5-6: two more college pilots around the 13 May 2027 deadline, and setup guides in English and Gujarati.",
         "amount": 300000,
         "currency": "INR",
         "frequency": "one-time",
