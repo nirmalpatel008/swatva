@@ -1,0 +1,77 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Nirmal Chhodvadiya",
+    "email": "nmchhodvadiya008@gmail.com",
+    "description": "Independent data engineer based in Surat, Gujarat. I spent three years on the AWS India Big Data team and now teach cloud computing at a college and organise AWS User Group Surat. I started Swatva in November 2026 and am its only maintainer.",
+    "webpageUrl": {
+      "url": "https://github.com/nirmalpatel008"
+    }
+  },
+  "projects": [
+    {
+      "guid": "swatva",
+      "name": "Swatva",
+      "description": "Swatva helps colleges and other small Indian organisations find the personal data they hold, ahead of the DPDP Act deadline of 13 May 2027. It scans databases, spreadsheets and folders on the organisation's own machine, recognises Indian personal data (Aadhaar with checksum, APAAR, PAN, mobile numbers, bank details, dates of birth, caste category, disability, names in English, Gujarati and Hindi) and writes a personal data map with values masked. Nothing leaves the machine. Most colleges can't afford compliance consultants, and their records are full of student data collected over years. Swatva is the free first step: knowing what you hold and where. It's on PyPI and has a browser demo that scans a file without uploading it.",
+      "webpageUrl": {
+        "url": "https://swatva.org",
+        "wellKnown": "https://swatva.org/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/nirmalpatel008/swatva"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["privacy", "data-protection", "compliance", "education", "india", "python", "security", "open-data"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "description": "Indian bank account in my name. Details shared directly with funders on request."
+      },
+      {
+        "guid": "github-sponsors",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/nirmalpatel008",
+        "description": "GitHub Sponsors, for one-time or monthly support from anywhere."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "college-pilots-2027",
+        "status": "active",
+        "name": "First college pilots and v0.2 (3 months)",
+        "description": "A milestone grant for January to April 2027, paid in three parts. Month 1: run Swatva with the IT department of a Gujarat college on its real records, and publish an anonymised case study (counts only, no personal data). Month 2: add MySQL and PostgreSQL connectors, and an optional scan of a college's own public website for documents that expose personal data. Month 3: release v0.2, publish setup guides in English and Gujarati, and run pilots at two more colleges before the May 2027 deadline.",
+        "amount": 150000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": ["bank"]
+      },
+      {
+        "guid": "maintainer",
+        "status": "active",
+        "name": "Ongoing maintainer support",
+        "description": "Lets me give Swatva about half my working time: fixing issues, adding detectors for Indian ID formats, the Track and Act stages of the roadmap (change logs, data requests, deletion with proof), and visiting colleges to set it up with their staff.",
+        "amount": 1000,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": ["bank", "github-sponsors"]
+      },
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support in any amount",
+        "description": "One-time or recurring support of any size.",
+        "amount": 0,
+        "currency": "INR",
+        "frequency": "other",
+        "channels": ["github-sponsors", "bank"]
+      }
+    ]
+  }
+}
